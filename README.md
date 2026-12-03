@@ -158,7 +158,7 @@ GRAMPay focuses on secure transaction record exchange through:
 
 ---
 
-##  Future Scope
+##  Future Scope of GRAMPay
 
 - Integration with authorized banking and payment infrastructure.
 - Support for regional languages such as Kannada and Hindi.
